@@ -1,0 +1,1097 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!-- saved from url=(0078)https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm -->
+<html xmlns="https://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta content="es" http-equiv="Content-Language">
+<title>Circuitos en Serie y Paralelo: Cálculo, Ejercicios Resueltos y Análisis Completo</title>
+<meta name="keywords" content="circuitos en serie, circuitos en paralelo, ejercicios circuitos en serie, ejercicios de circuitos en paralelo, calcular circuitos serie paralelo, ley de ohm, resistencia equivalente, circuitos mixtos, cálculo de circuitos eléctricos, ejercicios resueltos circuitos, análisis circuitos">
+<meta name="description" content="Aprende a calcular circuitos en serie y en paralelo con ejercicios resueltos paso a paso. Guía completa con la Ley de Ohm, resistencia equivalente, análisis de circuitos mixtos y métodos profesionales. Incluye ejemplos prácticos y fórmulas explicadas.">
+<meta name="DC.Title" content="Circuitos en Serie y Paralelo: Cálculo y Ejercicios Resueltos">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<link rel="stylesheet" type="text/css" href="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/css-base.css">
+<link rel="stylesheet" type="text/css" media="screen and (max-device-width: 800px)" href="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/css-base-adaptable.css">
+<meta name="author" content="https://www.areatecnologia.com">
+<link rel="shortcut icon" href="https://www.areatecnologia.com/tecnologia.ico">
+<script async="" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/5e31562a46b8180012d48a7c.js.descarga"></script><script async="" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/f.txt"></script>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({
+google_ad_client: "ca-pub-4618305972368704e+15",
+enable_page_level_ads: true
+});
+</script>
+<style type="text/css">
+a.external {color:#0000ff;}
+.concepto-importante {
+    background-color: #e3f2fd;
+    border-left: 5px solid #2196F3;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.formula-destacada {
+    background-color: #fff8e1;
+    border: 2px dashed #ffa000;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+.tabla-comparativa {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+.tabla-comparativa th {
+    background-color: #1976d2;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+.tabla-comparativa td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+.tabla-comparativa tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+.ventaja {
+    color: #388e3c;
+    font-weight: bold;
+}
+.caracteristica {
+    background-color: #e8f5e9;
+    padding: 10px;
+    margin: 10px 0;
+    border-left: 4px solid #4caf50;
+}
+.metodo-calculo {
+    background-color: #fff3e0;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+/* Estilos para índice de contenidos */
+.texto a[href^="#"] {
+    color: #0000ff;
+}
+.texto a[href^="#"]:hover {
+    color: #ff0000;
+}
+.texto a[href^="#"]:visited {
+    color: #0000ff;
+}
+</style>
+<style type="text/css">#st-el-1 {
+  font-family: "Helvetica Neue", Verdana, Helvetica, Arial, sans-serif;;
+  direction: ltr;
+  display: block;
+  opacity: 1;
+  text-align: center;
+  z-index: 94034;
+}
+#st-el-1.st-animated {
+  -moz-transition: o 0.2s ease-in, p 0.2s ease-in, a 0.2s ease-in, c 0.2s ease-in, i 0.2s ease-in, t 0.2s ease-in, y 0.2s ease-in; -ms-transition: o 0.2s ease-in, p 0.2s ease-in, a 0.2s ease-in, c 0.2s ease-in, i 0.2s ease-in, t 0.2s ease-in, y 0.2s ease-in; -o-transition: o 0.2s ease-in, p 0.2s ease-in, a 0.2s ease-in, c 0.2s ease-in, i 0.2s ease-in, t 0.2s ease-in, y 0.2s ease-in; -webkit-transition: o 0.2s ease-in, p 0.2s ease-in, a 0.2s ease-in, c 0.2s ease-in, i 0.2s ease-in, t 0.2s ease-in, y 0.2s ease-in; transition: o 0.2s ease-in, p 0.2s ease-in, a 0.2s ease-in, c 0.2s ease-in, i 0.2s ease-in, t 0.2s ease-in, y 0.2s ease-in;
+}
+#st-el-1.st-hidden {
+  opacity: 0;
+}
+
+#st-el-1.st-preview {
+  display: none!important;
+  opacity: 0!important;
+}
+#st-el-1.st-hide {
+  display: none;
+}
+#st-el-1 .st-btn {
+  -moz-box-sizing: border-box;
+-webkit-box-sizing: border-box;
+box-sizing: border-box;
+  -moz-transition: opacity 0.2s ease-in, top 0.2s ease-in; -ms-transition: opacity 0.2s ease-in, top 0.2s ease-in; -o-transition: opacity 0.2s ease-in, top 0.2s ease-in; -webkit-transition: opacity 0.2s ease-in, top 0.2s ease-in; transition: opacity 0.2s ease-in, top 0.2s ease-in;
+  -moz-border-radius: 4px;
+-webkit-border-radius: 4px;
+border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  font-size: 12px;
+  height: 32px;
+  line-height: 32px;
+  margin-right: 8px;
+  padding: 0 10px;
+  position: relative;
+  text-align: center;
+  top: 0;
+  vertical-align: top;
+  white-space: nowrap;
+}
+#st-el-1 .st-btn:last-child {
+  margin-right: 0;
+}
+#st-el-1 .st-btn > svg {
+  height: 16px;
+  width: 16px;
+  position: relative;
+  top: 8px;
+  vertical-align: top;
+}
+#st-el-1 .st-btn > img {
+  display: inline-block;
+  height: 16px;
+  width: 16px;
+  position: relative;
+  top: 8px;
+  vertical-align: top;
+}
+#st-el-1 .st-btn > span {
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  color: #fff;
+  display: inline-block;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  min-width: 60px;
+  opacity: 1;
+  padding: 0 6px;
+  position: relative;
+  vertical-align: top;
+}
+#st-el-1.st-has-labels .st-btn {
+  min-width: 120px;
+}
+#st-el-1.st-has-labels .st-btn.st-remove-label {
+  min-width: 50px;
+}
+#st-el-1.st-has-labels .st-btn.st-remove-label > span {
+  display: none;
+}
+#st-el-1.st-has-labels .st-btn.st-hide-label > span {
+  display: none;
+}
+#st-el-1 .st-total {
+  color: #555;
+  display: inline-block;
+  font-weight: 500;
+  line-height: 12px;
+  margin-right: 0;
+  max-width: 80px;
+  padding: 4px 8px;
+  text-align: center;
+}
+#st-el-1 .st-total.st-hidden {
+  display: none;
+}
+#st-el-1 .st-total > span {
+  font-size: 16px;
+  line-height: 17px;
+  display: block;
+  padding: 0;
+}
+#st-el-1 .st-total > span.st-shares {
+  font-size: 9px;
+  line-height: 9px;
+}
+#st-el-1.st-justified {
+  display: flex;
+  text-align: center;
+}
+#st-el-1.st-justified .st-btn {
+  -moz-flex: 1;
+-ms-flex: 1;
+-webkit-flex: 1;
+flex: 1;
+}#st-el-1 .st-btn:hover {
+  opacity: .8;
+  top: -4px;
+}#st-el-1 .st-btn[data-network='facebook'] {
+  background-color: #4267B2
+}
+#st-el-1 .st-btn[data-network='facebook'] img {
+  filter: 
+}
+#st-el-1 .st-btn[data-network='facebook'] > span {
+  color: #fff
+}
+#st-el-1 .st-btn[data-network='twitter'] {
+  background-color: #000000
+}
+#st-el-1 .st-btn[data-network='twitter'] img {
+  filter: 
+}
+#st-el-1 .st-btn[data-network='twitter'] > span {
+  color: #fff
+}
+#st-el-1 .st-btn[data-network='pinterest'] {
+  background-color: #CB2027
+}
+#st-el-1 .st-btn[data-network='pinterest'] img {
+  filter: 
+}
+#st-el-1 .st-btn[data-network='pinterest'] > span {
+  color: #fff
+}
+#st-el-1 .st-btn[data-network='email'] {
+  background-color: #7d7d7d
+}
+#st-el-1 .st-btn[data-network='email'] img {
+  filter: 
+}
+#st-el-1 .st-btn[data-network='email'] > span {
+  color: #fff
+}#st-el-1 .st-btn[data-network='snapchat'] > span {
+  color: #333};
+}</style><style type="text/css">#st-3 {
+  font-family: "Helvetica Neue", Verdana, Helvetica, Arial, sans-serif;;
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  backface-visibility: hidden;
+  display: block;
+  position: fixed;
+  opacity: 1;
+  text-align: left;
+  top: 160px;
+  z-index: 94034;
+}
+#st-3.st-left {
+  left: 0px;
+}
+#st-3.st-hidden.st-left {
+  left: -48px;
+}
+#st-3.st-hidden {
+  width: 96px;
+}
+#st-3.st-preview {
+  display: none!important;
+  opacity: 0!important;
+}
+#st-3 > div {
+  clear: left;
+  float: left;
+}
+#st-3 .st-btn {
+  -moz-box-sizing: border-box;
+-webkit-box-sizing: border-box;
+box-sizing: border-box;
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  font-size: NaNpx;
+  height: 48px;
+  line-height: 24px;
+  margin-bottom: 0;
+  opacity: 1;
+  overflow: hidden;
+  padding: 12px;
+  position: relative;
+  text-align: left;
+  top: 0;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 48px;
+}
+#st-3 .st-btn.st-first {
+  border-top: none;
+  border-top-right-radius: 4px;
+}
+#st-3 .st-btn.st-last {
+  border-bottom: none;
+  border-bottom-right-radius: 4px;
+}
+#st-3 .st-btn > svg {
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  height: 24px;
+  margin-left: 0;
+  vertical-align: top;
+  width: 24px;
+}
+#st-3 .st-btn > img {
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  height: 24px;
+  margin-left: 0;
+  vertical-align: top;
+  width: 24px;
+}
+#st-3 .st-btn > span {
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  color: #fff;
+  display: inline-block;
+  font-weight: 500;
+  left: -35px;
+  letter-spacing: 0.5px;
+  opacity: 0;
+  padding: 0 6px;
+  position: relative;
+  vertical-align: top;
+  filter: alpha(opacity=0);
+}
+#st-3 .st-btn.st-hide-label > span {
+  display: none !important;
+}
+#st-3 .st-total {
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  background: #fff;
+  color: #555;
+  display: inline-block;
+  font-weight: 500;
+  line-height: 18px;
+  margin-right: 0;
+  min-height: 34px;
+  max-width: 80px;
+  opacity: 1;
+  padding: 4px 0;
+  text-align: center;
+  width: 48px;
+}
+#st-3 .st-total.st-hidden {
+  display: none;
+}
+#st-3 .st-total > span {
+  display: block;
+  font-size: 18px;
+  line-height: 21px;
+  padding: 0;
+}
+#st-3 .st-total > span.st-shares {
+  font-size: 11px;
+  line-height: 11px;
+}
+#st-3 .st-toggle {
+  left: -48px;
+  -moz-transition: all 0.2s ease-in; -ms-transition: all 0.2s ease-in; -o-transition: all 0.2s ease-in; -webkit-transition: all 0.2s ease-in; transition: all 0.2s ease-in;
+  background: #ccc;
+  border-bottom-right-radius: 4px;
+  color: white;
+  cursor: pointer;
+  font-size: 24px;
+  line-height: 24px;
+  position: relative;
+  text-align: center;
+  width: 48px;
+}
+#st-3.st-hidden .st-toggle {
+  border-top-right-radius: 4px;
+}
+#st-3.st-left .st-toggle .st-left {
+  display: inline-block;
+}
+#st-3.st-left.st-hidden .st-toggle .st-left {
+  display: none;
+}
+#st-3.st-left .st-toggle .st-right {
+  display: none;
+}
+#st-3.st-left.st-hidden .st-toggle .st-right {
+  display: inline-block;
+}#st-3:hover .st-toggle {
+  left: 0;
+}
+#st-3.st-hidden:hover .st-toggle {
+  left: 48px;
+}
+#st-3.st-toggleable:hover .st-btn.st-last {
+  border-bottom-right-radius: 0;
+}
+#st-3.st-toggleable:hover .st-btn.st-last:hover {
+  border-bottom-right-radius: 4px;
+}
+#st-3 .st-btn:hover {
+  border-bottom-right-radius: 4px;
+  border-top-right-radius: 4px;
+}
+#st-3.st-has-labels .st-btn:hover {
+  width: 140px;
+}
+#st-3:not(.st-has-labels) .st-btn:hover {
+  width: 62px;
+}
+#st-3 .st-btn.st-hide-label:hover {
+  width: 62px;
+}
+#st-3 .st-btn:hover > svg {
+  margin-left: 5px;
+}
+#st-3 .st-btn:hover > img {
+  margin-left: 5px;
+}
+#st-3 .st-btn:hover > span {
+  opacity: 1;
+  display: inline-block;
+  left: 0;
+  filter: alpha(opacity=100);
+}
+@media (max-width: 1024) {
+  #st-3 .st-btn:hover > svg {
+    margin-left: 0;
+  }
+  #st-3 .st-btn:hover > span {
+    display: none;
+  }
+}@media (max-width: 1024) {
+  #st-3 {
+  bottom: 0;
+  display: none;
+  left: 0;
+  right: 0;
+  top: auto;
+  width: 100%;
+}
+#st-3.st-hidden {
+  bottom: -48px;
+  width: 100%;
+}
+#st-3.st-hidden.st-left {
+  left: 0;
+}
+#st-3.st-hidden.st-right {
+  right: 0;
+}
+#st-3 > div {
+  -moz-flex: 1;
+  -ms-flex: 1;
+  -webkit-flex: 1;
+  clear: none;
+  flex: 1;
+  float: none;
+}
+#st-3 .st-total {
+  background: #fff;
+  padding: 6px 8px;
+}
+#st-3 .st-btn {
+  -moz-border-radius: 0 !important;
+-webkit-border-radius: 0 !important;
+border-radius: 0 !important;
+  text-align: center;
+  width: auto;
+}
+#st-3 .st-btn > span {
+  display: none;
+}
+#st-3 .st-toggle {
+  display: none;
+}
+}#st-3 .st-btn[data-network='facebook'] {
+  background-color: #4267B2
+}
+#st-3 .st-btn[data-network='facebook'] img {
+  filter: 
+}
+#st-3 .st-btn[data-network='facebook'] > span {
+  color: #fff
+}
+#st-3 .st-btn[data-network='twitter'] {
+  background-color: #000000
+}
+#st-3 .st-btn[data-network='twitter'] img {
+  filter: 
+}
+#st-3 .st-btn[data-network='twitter'] > span {
+  color: #fff
+}#st-3 .st-btn[data-network='snapchat'] > span {
+  color: #333};
+}#st-3 .st-btn[data-network='copy']:hover {
+  width: max-content;
+}</style></head>
+<body>
+<div class="contenido">
+<div class="contenedor">
+<div class="logo">
+<a href="https://www.areatecnologia.com/" target="_blank" title="temas de tecnologia">
+<img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/TECNOLOGIA.jpg" alt="temas de tecnologia" width="100%" height="108" longdesc="tecnologia"></a>
+</div>
+<div class="titulo">
+<h1>CIRCUITOS EN SERIE Y EN PARALELO</h1>
+</div>
+<div class="cuerpo">
+<div class="bloque-anunciosysocial">
+<div id="menu_simple">
+<div id="menu_simple_de">
+<ul>
+<li><a href="https://www.areatecnologia.com/" target="_blank" title="temas de tecnologia">Home</a></li>
+<li><a href="https://www.areatecnologia.com/comunicacion.htm" target="_blank" title="La Comunicacion">Comunicacion</a></li>
+<li><a href="https://www.areatecnologia.com/Instalaciones-viviendas.htm" target="_blank" title="Instalaciones Viviendas">Instalaciones</a></li>
+<li><a href="https://www.areatecnologia.com/Fotovoltaica.htm" target="_blank" title="Fotovoltaica">Fotovoltaica</a></li>
+<li><a href="https://www.areatecnologia.com/ejerciciosautoev.htm" target="_blank" title="Ejercicios">Ejercicios</a></li>
+<li><a href="https://www.areatecnologia.com/materiales.htm" target="_blank" title="Materiales">Materiales</a></li>
+<li><a href="https://www.areatecnologia.com/Programas-gratis-tecnologia.htm" target="_blank" title="Programas Gratis Para Tecnologia">Programas</a></li> 
+<li><a href="https://www.areatecnologia.com/comunicacion.htm" target="_blank" title="La Comunicacion">Comunicacion</a></li>
+<li><a href="https://www.areatecnologia.com/HERRAMIENTAS.htm" target="_blank" title="Las Herramientas">Herramientas</a></li>
+<li><a href="https://www.areatecnologia.com/Maquinas_electricas.htm" target="_blank" title="Maquinas Electricas">Maquinas Electricas</a></li>
+<li><a href="https://www.areatecnologia.com/libros-tecnologia.html" target="_blank" title="Libros Tecnologia"><p>Libros Tecnologia</p></a></li> 
+</ul>
+</div>
+<div id="menu_simple_iz">
+<ul>
+<li><a href="https://www.areatecnologia.com/buscador.html" target="_blank" title="Buscador Areatecnologia">Buscar</a></li>
+<li><a href="https://www.areatecnologia.com/electricidad.htm" target="_blank" title="Electricidad">Electricidad</a></li>
+<li><a href="https://www.areatecnologia.com/Electronica.htm" target="_blank" title="Aprender Electronica">Electronica</a></li>
+<li><a href="https://www.areatecnologia.com/INFORMATICA.htm" target="_blank" title="Aprender Informatica">Informatica</a></li>
+<li><a href="https://www.areatecnologia.com/estructuras.htm" target="_blank" title="Estructuras">Estructuras</a></li>
+<li><a href="https://www.areatecnologia.com/Los-mecanismos.htm" target="_blank" title="Los Mecanismos">Mecanismos</a></li>
+<li><a href="https://www.areatecnologia.com/neumatica-hidraulica.htm" target="_blank" title="Neumatica Hidraulica">Neumatica</a></li> 
+<li><a href="https://www.areatecnologia.com/Dibujo-tecnico.htm" target="_blank" title="Dibujo Tecnico">Dibujo Tecnico</a></li>
+<li><a href="https://www.areatecnologia.com/Juegos-Tecnologia.htm" target="_blank" title="Juegos de Tecnologia">Juegos</a></li>
+<li><a href="https://www.areatecnologia.com/instrumentos-de-medida.html" target="_blank" title="Instrumentos de Medicion">Instrumentos de Medicion</a></li>
+<li><a href="https://www.areatecnologia.com/Sobre-tecnologia.htm" target="_blank" title="Cosas Tecnologicas"><p>Cosas Tecnologicas</p></a></li>
+</ul>
+</div>
+</div>
+<div class="bloque-anuncio1">
+</div>
+<br>
+<div class="bloque-social">
+</div>
+<div class="pagina-fans">
+</div>
+</div>
+
+<div class="texto">
+
+<p>En esta ocasión te vamos a explicar los <strong>circuitos en serie y en paralelo</strong> en corriente continua con métodos profesionales de análisis.</p>
+
+<p>También verás que hay enlaces para aprender a calcular los <strong>circuitos mixtos</strong> y los de <strong>corriente alterna</strong>.</p>
+
+<div class="concepto-importante">
+Antes de aprender los circuitos en serie y paralelo tienes que saber calcular los más sencillos, es decir los de 1 solo receptor. Te recomendamos el enlace: <a href="https://www.areatecnologia.com/TUTORIALES/CIRCUITOS%20DE%20UNA%20LAMPARA.htm" target="_blank" title="Calculo Circuitos de Una Lámpara">Calculo Circuitos de Una Lámpara</a> para aprender la <a href="https://www.areatecnologia.com/electricidad/leyes-electricidad.html" target="_blank" title="Ley de Ohm">ley de ohm</a> y los <a href="https://www.areatecnologia.com/electricidad/circuitos-electricos.html" target="_blank" title="Elementos de un Circuito Eléctrico">elementos de un circuito eléctrico</a>, en caso de que no lo sepas.
+</div>
+
+<p>También se supone que conoces las <strong><a href="https://www.areatecnologia.com/Magnitudes-electricas.htm" target="_blank" title="Magnitudes Eléctricas">Magnitudes Eléctricas</a></strong> de tensión, intensidad y resistencia.</p>
+
+<p>Por último y antes de empezar, te recomendamos el siguiente libro para aprender los principios básico de la electricidad y el cálculo de circuitos eléctricos, tanto de corriente contínua como de alterna:</p>
+
+<p><strong><a href="https://amzn.to/48jNCkL" target="_blank" title="Libro Circuitos Eléctricos">Libro Circuitos Eléctricos</a></strong></p>
+
+<p>O hacer <strong><a href="https://www.udemy.com/course/circuitos-electricos-en-corriente-continua/?couponCode=9E773C2AD5BFB19CE634" target="_blank" rel="nofollow" title="Curso Circuitos Eléctricos">el curso en UDEMY para aprender a resolver circuitos de corriente contínua</a></strong></p>
+
+<h2>Índice de Contenidos:</h2>
+<ul>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#fundamentos">Fundamentos del Análisis de Circuitos</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#serie">Circuitos en Serie</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#ejercicios-serie">Ejercicios Circuitos en Serie</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#paralelo">Circuitos en Paralelo</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#ejercicios-paralelo">Ejercicios Circuitos en Paralelo</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#comparativa">Comparativa Serie vs Paralelo</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#metodos-avanzados">Métodos Avanzados de Análisis</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#mixtos">Circuitos Mixtos</a></li>
+<li><a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm#alterna">Circuitos en Corriente Alterna</a></li>
+</ul>
+
+<h2 id="fundamentos">Fundamentos del Análisis de Circuitos Eléctricos</h2>
+
+<p>El <strong>análisis de circuitos eléctricos</strong> se basa en leyes fundamentales que rigen el comportamiento de la corriente eléctrica y el voltaje. Comprender estas leyes es esencial antes de abordar circuitos más complejos.</p>
+
+<h3>La Ley de Ohm: Fundamento del Cálculo</h3>
+
+<p>La <strong><a href="https://www.areatecnologia.com/electricidad/leyes-electricidad.html" target="_blank" title="Ley de Ohm">Ley de Ohm</a></strong> establece la relación fundamental entre voltaje (V), corriente (I) y resistencia (R) en cualquier elemento del circuito:</p>
+
+<div class="formula-destacada">
+<strong>V = I × R</strong><br>
+<span style="font-size:14px;">Voltaje (V) = Intensidad (A) × Resistencia (Ω)</span>
+</div>
+
+<p>De esta fórmula principal se derivan las otras dos formas:</p>
+
+<ul>
+<li><strong>I = V / R</strong> → Para calcular la intensidad de corriente</li>
+<li><strong>R = V / I</strong> → Para calcular la resistencia</li>
+</ul>
+
+<div class="concepto-importante">
+<strong>Unidades Fundamentales:</strong> Siempre usa Voltios (V) para tensión, Amperios (A) para intensidad y Ohmios (Ω) para resistencia. La consistencia de unidades es crítica para obtener resultados correctos.
+</div>
+
+<h3>Potencia Eléctrica en Circuitos</h3>
+
+<p>La <strong><a href="https://www.areatecnologia.com/electricidad/potencia-electrica.html" target="_blank" title="Potencia Eléctrica">potencia eléctrica</a></strong> (P) representa la tasa de energía consumida o disipada en un circuito. Se mide en Vatios (W) y se calcula mediante:</p>
+
+<div class="formula-destacada">
+<strong>P = V × I</strong><br>
+Potencia (W) = Voltaje (V) × Intensidad (A)
+</div>
+
+<p>Fórmulas alternativas combinando con la Ley de Ohm:</p>
+<ul>
+<li><strong>P = I² × R</strong> → Útil cuando conoces intensidad y resistencia</li>
+<li><strong>P = V² / R</strong> → Útil cuando conoces voltaje y resistencia</li>
+</ul>
+
+<p><strong>Principio fundamental:</strong> En cualquier circuito (serie, paralelo o mixto), la suma de las potencias individuales siempre es igual a la potencia total: <strong>Pt = P1 + P2 + P3 + ...</strong></p>
+
+<h2 id="serie">Circuitos en Serie</h2>
+
+<p>Los <strong>circuitos en serie</strong> son configuraciones donde los componentes se conectan uno detrás de otro, formando un único camino para la corriente eléctrica.</p>
+
+<h3>Características Fundamentales de los Circuitos en Serie</h3>
+
+<div class="caracteristica">
+<strong>✓ Conexión:</strong> Los elementos están conectados como los eslabones de una cadena (el final de uno con el principio del otro). La salida de uno a la entrada del siguiente y así sucesivamente hasta cerrar el circuito.
+</div>
+
+<p>Veamos una bombilla y un timbre conectados en serie:</p>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/circuito-serie.jpg" alt="Circuito en Serie" width="400"></p>
+
+<div class="caracteristica">
+<strong>✓ Intensidad Común:</strong> Todos los elementos que se conectan en serie tienen la misma intensidad, o lo que es lo mismo, la misma intensidad recorre todos los elementos conectados en serie.
+</div>
+
+<p>Fíjate que la intensidad que sale de la pila es la misma que atraviesa cada receptor:</p>
+
+<div class="formula-destacada">
+<strong>It = I1 = I2 = I3 = ...</strong>
+</div>
+
+<div class="caracteristica">
+<strong>✓ Suma de Tensiones:</strong> La tensión total de los elementos conectados en serie es la suma de cada una de las tensiones en cada elemento.
+</div>
+
+<div class="formula-destacada">
+<strong>Vt = V1 + V2 + V3 + ...</strong>
+</div>
+
+<div class="caracteristica">
+<strong>✓ Suma de Resistencias:</strong> La resistencia total de todos los receptores conectados en serie es la suma de la resistencia de cada receptor.
+</div>
+
+<div class="formula-destacada">
+<strong>Rt = R1 + R2 + R3 + ...</strong>
+</div>
+
+<div class="concepto-importante">
+<strong>⚠ Advertencia Crítica:</strong> Si un elemento de los conectados en serie deja de funcionar, los demás también dejarán de funcionar. Date cuenta que si por un elemento no circula corriente al estar en serie con el resto, por los demás tampoco, ya que por todos pasa la misma corriente o intensidad (es como si se cortara el circuito).
+</div>
+
+<h3>Resistencia Equivalente en Serie</h3>
+
+<p>La <strong><a href="https://www.areatecnologia.com/electricidad/resistencia-equivalente.html" target="_blank" title="Resistencia Equivalente">resistencia equivalente</a></strong> (también llamada resistencia total) es una resistencia única que puede sustituir a todas las resistencias en serie sin cambiar el comportamiento del circuito.</p>
+
+<p>Veamos como se resuelve un circuito en serie con 3 resistencias:</p>
+
+
+
+<h2 id="ejercicios-serie">Ejercicios de Circuitos en Serie Resueltos</h2>
+
+<p>Lo primero será calcular la <strong>resistencia total</strong> o <strong>resistencia equivalente</strong> porque podemos sustituir todas las resistencias de los receptores en serie por una sola cuyo valor será el de la resistencia total.</p>
+
+<p>Fíjate en el circuito siguiente:</p>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/circuitos-serie.jpg" alt="Circuito Serie 3 Resistencias" width="450"></p>
+
+<div class="metodo-calculo">
+<strong>Paso 1: Calcular Resistencia Total</strong><br>
+Rt = R1 + R2 + R3 = 10 + 5 + 15 = <strong>30Ω</strong><br><br>
+El circuito equivalente quedaría con una sola resistencia de 30 ohmios.
+</div>
+
+<div class="metodo-calculo">
+<strong>Paso 2: Calcular Intensidad Total</strong><br>
+Según la <a href="https://www.areatecnologia.com/electricidad/leyes-electricidad.html" target="_blank" title="Ley de Ohm">ley de ohm</a>:<br>
+	<br>
+<strong>It = Vt / Rt = 6 / 30 = 0,2 A</strong><br><br>
+Como todas las intensidades en serie son iguales:<br>
+<strong>It = I1 = I2 = I3 = 0,2A</strong> (Todas valen 0,2 amperios)
+</div>
+
+<div class="metodo-calculo">
+<strong>Paso 3: Calcular Tensiones Individuales</strong><br>
+Aplicamos la ley de ohm en cada receptor:<br>
+<strong>V1 = I1 × R1 = 0,2 × 10 = 2V</strong><br>
+<strong>V2 = I2 × R2 = 0,2 × 5 = 1V</strong><br>
+<strong>V3 = I3 × R3 = 0,2 × 15 = 3V</strong>
+</div>
+
+<div class="metodo-calculo">
+<strong>Paso 4: Verificación</strong><br>
+Comprobamos si efectivamente las suma de las tensiones es igual a la tensión total:<br>
+<strong>Vt = V1 + V2 + V3 = 2 + 1 + 3 = 6 V</strong> ✓ Correcto
+</div>
+
+<div class="concepto-importante">
+<strong>Recuerda:</strong> Para tener un circuito resuelto por completo es necesario que conozcas el valor de <strong>R, I y V</strong> del circuito total, y la de cada uno de los receptores: Vt, It y Rt; V1, I1 y R1; V2, I2 y R2; V3, I3 y R3.
+</div>
+
+<p>Como ves ya tenemos todos los datos del circuito, por lo tanto ¡Ya tenemos resuelto nuestro circuito en serie!</p>
+
+<h3>Cálculo de Potencias en Serie</h3>
+
+<p>Puede que nos pidan calcular las <strong><a href="https://www.areatecnologia.com/electricidad/potencia-electrica.html" target="_blank" title="Potencia Eléctrica">potencias</a></strong> en el circuito. Sabiendo la fórmula de la potencia que es <strong>P = V × I</strong>:</p>
+
+<div class="metodo-calculo">
+<strong>Pt = Vt × It = 6 × 0,2 = 1,2w</strong><br>
+<strong>P1 = V1 × I1 = 2 × 0,2 = 0,4w</strong><br>
+<strong>P2 = V2 × I2 = 1 × 0,2 = 0,2w</strong><br>
+<strong>P3 = V3 × I3 = 3 × 0,2 = 0,6w</strong><br><br>
+Fíjate que la suma de las potencias de cada receptor siempre es igual a la potencia total (en serie y en paralelo):<br>
+<strong>Pt = P1 + P2 + P3 = 0,4 + 0,2 + 0,6 = 1,2w</strong> ✓
+</div>
+
+<h3>Cálculo de Energía Consumida</h3>
+
+<p>Si nos piden la <strong>energía consumida</strong> en un tiempo determinado aplicamos la fórmula: <strong>E = P × t</strong></p>
+
+<p>Por ejemplo para 2 horas:</p>
+<ul>
+<li><strong>Et = Pt × t = 1,2 × 2 = 2,4 Wh</strong> (vatios por hora)</li>
+</ul>
+
+<p>Si nos piden en Kwh (kilovatios por hora) antes de aplicar la fórmula tendremos que pasar los vatios de potencia a kilovatios dividiendo entre mil:</p>
+<ul>
+<li><strong>Pt = 0,0012 Kw</strong></li>
+<li><strong>Et = 0,0012 × 2 = 0,0024 Kwh</strong></li>
+</ul>
+
+<p>Aquí tienes otros dos circuitos en serie resueltos:</p>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/Ejercicio-resistencias-serie.JPG" alt="Circuitos Serie Resueltos" width="600"></p>
+
+<p>Ojo que no te despiste la colocación de las resistencias en el segundo circuito, si te fijas están una a continuación de otra, por lo tanto están en serie.</p>
+
+<p>Para circuitos en serie en corriente alterna visita este enlace: <strong><a href="https://www.areatecnologia.com/electricidad/circuitos-de-corriente-alterna.html" target="_blank" title="Circuitos Corriente Alterna">Circuitos Corriente Alterna</a></strong></p>
+
+<h2 id="paralelo">Circuitos en Paralelo</h2>
+
+<p>Los <strong>circuitos en paralelo</strong> son configuraciones donde los componentes comparten sus puntos de conexión, creando múltiples caminos para la corriente eléctrica.</p>
+
+<h3>Características Fundamentales de los Circuitos en Paralelo</h3>
+
+<div class="caracteristica">
+<strong>✓ Conexión:</strong> Los elementos tienen conectadas sus entradas a un mismo punto del circuito y sus salidas a otro mismo punto del circuito.
+</div>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/circuito-paralelo.jpg" alt="Circuito en Paralelo" width="400"></p>
+
+<div class="caracteristica">
+<strong>✓ Voltaje Común:</strong> Todos los elementos o receptores conectados en paralelo están a la misma tensión.
+</div>
+
+<div class="formula-destacada">
+<strong>Vt = V1 = V2 = V3 = ...</strong>
+</div>
+
+<div class="caracteristica">
+<strong>✓ Suma de Intensidades:</strong> La suma de la intensidad que pasa por cada uno de los receptores es la intensidad total.
+</div>
+
+<div class="formula-destacada">
+<strong>It = I1 + I2 + I3 + ...</strong>
+</div>
+
+<p><strong>OJO no te confundas</strong>, si te fijas es al revés que en serie.</p>
+
+<div class="caracteristica">
+<strong>✓ Resistencia Equivalente:</strong> La resistencia total o equivalente de los receptores conectados en paralelo se calcula con la siguiente fórmula:
+</div>
+
+<div class="formula-destacada">
+<strong>1/Rt = 1/R1 + 1/R2 + 1/R3 + ...</strong><br><br>
+<span style="font-size:14px;">O despejando: <strong>Rt = 1 / (1/R1 + 1/R2 + 1/R3 + ...)</strong></span>
+</div>
+
+<p><strong>Fórmula simplificada para dos resistencias en paralelo:</strong></p>
+
+<div class="formula-destacada">
+<strong>Rt = (R1 × R2) / (R1 + R2)</strong><br>
+<span style="font-size:14px;">"Producto dividido por suma"</span>
+</div>
+
+<div class="concepto-importante">
+<strong>✓ Ventaja Principal:</strong> Si un receptor deja de funcionar, los demás receptores siguen funcionando con normalidad. Este es el principal motivo por lo que la mayoría de los receptores se conectan en paralelo en las <a href="https://www.areatecnologia.com/Instalacion-electrica-viviendas.htm" target="_blank" title="Instalaciones Eléctricas">instalaciones eléctricas</a>.
+</div>
+
+<h2 id="ejercicios-paralelo">Ejercicios de Circuitos en Paralelo Resueltos</h2>
+
+<p>Vamos a calcular un circuito en paralelo. Podríamos seguir los mismos pasos que en serie (primero resistencia equivalente, luego la It, etc.), pero en este caso vamos a seguir otros pasos y nos evitaremos tener que utilizar la fórmula de la resistencia total.</p>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/circuito-paralelo.jpg" alt="Circuito Paralelo 3 Resistencias" width="450"></p>
+
+<div class="metodo-calculo">
+<strong>Paso 1: Identificar Tensiones</strong><br>
+Sabemos que todas las tensiones son iguales en paralelo:<br>
+<strong>Vt = V1 = V2 = V3 = 5V</strong> (todas valen 5 voltios)
+</div>
+
+<div class="metodo-calculo">
+<strong>Paso 2: Calcular Intensidades Individuales</strong><br>
+Aplicamos la ley de ohm (<strong>I = V / R</strong>) en cada receptor:<br>
+<strong>I1 = V1 / R1 = 5 / 10 = 0,5A</strong><br>
+<strong>I2 = V2 / R2 = 5 / 5 = 1A</strong><br>
+<strong>I3 = V3 / R3 = 5 / 15 = 0,33A</strong>
+</div>
+
+<div class="metodo-calculo">
+<strong>Paso 3: Calcular Intensidad Total</strong><br>
+La intensidad total del circuito será la suma de todas las de los receptores:<br>
+<strong>It = I1 + I2 + I3 = 0,5 + 1 + 0,33 = 1,83A</strong><br><br>
+(Nota: I3 realmente es 0,333333... por lo que cometeremos un pequeño error sumando solo 0,33, pero es tan pequeño que no pasa nada)
+</div>
+
+<div class="concepto-importante">
+¿Nos falta algo para acabar de resolver el circuito? Pues <strong>NO, ¡Ya tenemos nuestro circuito en paralelo resuelto!</strong> ¿Fácil no? Repito que podríamos empezar por calcular Rt con la fórmula, pero es más rápido de esta forma. Si quieres puedes probar de la otra manera y verás que te dará lo mismo.
+</div>
+
+<p>Para calcular las <strong>potencias y las energías</strong> se hace de la misma forma que en serie.</p>
+
+<p>Aquí te dejamos otro circuito en paralelo resuelto:</p>
+
+<p><img src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/Resistencias-paralelo.JPG" alt="Circuito Paralelo Resuelto" width="500"></p>
+
+<h2 id="comparativa">Comparativa Completa: Serie vs Paralelo</h2>
+
+<p>Esta tabla resumen te ayudará a identificar rápidamente las diferencias entre ambos tipos de circuitos:</p>
+
+<table class="tabla-comparativa">
+<tbody><tr>
+<th>Característica</th>
+<th>Circuitos en Serie</th>
+<th>Circuitos en Paralelo</th>
+</tr>
+<tr>
+<td><strong>Conexión</strong></td>
+<td>Un camino único, componentes uno tras otro</td>
+<td>Múltiples caminos, componentes comparten nodos</td>
+</tr>
+<tr>
+<td><strong>Intensidad (I)</strong></td>
+<td><strong>It = I1 = I2 = I3</strong> (igual en todos)</td>
+<td><strong>It = I1 + I2 + I3</strong> (se suma)</td>
+</tr>
+<tr>
+<td><strong>Voltaje (V)</strong></td>
+<td><strong>Vt = V1 + V2 + V3</strong> (se suma)</td>
+<td><strong>Vt = V1 = V2 = V3</strong> (igual en todos)</td>
+</tr>
+<tr>
+<td><strong>Resistencia Total</strong></td>
+<td><strong>Rt = R1 + R2 + R3</strong></td>
+<td><strong>1/Rt = 1/R1 + 1/R2 + 1/R3</strong></td>
+</tr>
+<tr>
+<td><strong>Potencia Total</strong></td>
+<td><strong>Pt = P1 + P2 + P3</strong> (en ambos casos)</td>
+<td><strong>Pt = P1 + P2 + P3</strong> (en ambos casos)</td>
+</tr>
+<tr>
+<td><strong>Si falla un componente</strong></td>
+<td>❌ Todo el circuito deja de funcionar</td>
+<td>✓ Los demás componentes siguen funcionando</td>
+</tr>
+<tr>
+<td><strong>Aplicación típica</strong></td>
+<td>Luces navideñas antiguas, fusibles</td>
+<td>Instalaciones domésticas, enchufes</td>
+</tr>
+<tr>
+<td><strong>Rt comparada con resistencias individuales</strong></td>
+<td>Rt es MAYOR que cualquier resistencia individual</td>
+<td>Rt es MENOR que la resistencia más pequeña</td>
+</tr>
+</tbody></table>
+
+<h2 id="metodos-avanzados">Métodos Avanzados de Análisis de Circuitos</h2>
+
+<p>Para circuitos más complejos que combinan elementos en serie y paralelo, existen <strong>métodos sistemáticos profesionales</strong> que facilitan el análisis:</p>
+
+<h3>1. Método "Descomponer y Reconstruir" (Break-Down Build-Up)</h3>
+
+<p>Este es el método más utilizado en la industria para analizar <a href="https://www.areatecnologia.com/electricidad/circuitos-electricos.html" target="_blank" title="Circuitos Eléctricos">circuitos eléctricos</a> complejos:</p>
+
+<div class="metodo-calculo">
+<strong>Fase 1: Descomponer (Break It Down)</strong>
+<ol>
+<li>Redibuja el circuito en forma lineal para identificar claramente relaciones serie/paralelo</li>
+<li>Combina resistencias usando fórmulas de resistencia equivalente</li>
+<li>Redibuja nuevamente simplificando hasta obtener una sola resistencia total</li>
+<li>Aplica la Ley de Ohm para determinar la corriente total del circuito</li>
+</ol>
+</div>
+
+<div class="metodo-calculo">
+<strong>Fase 2: Reconstruir (Build It Up)</strong>
+<ol>
+<li>Retrocede paso a paso por los dibujos anteriores</li>
+<li>Determina voltaje y corriente en cada resistor usando la Ley de Ohm</li>
+<li>Verifica que la suma de potencias coincida con la potencia total</li>
+</ol>
+</div>
+
+<h3>2. Leyes de Kirchhoff para Circuitos Complejos</h3>
+
+<p>Las <strong>Leyes de Kirchhoff</strong> son fundamentales para analizar circuitos que no se pueden simplificar fácilmente:</p>
+
+<div class="concepto-importante">
+<strong>Ley de Corrientes de Kirchhoff (KCL - Kirchhoff's Current Law):</strong><br>
+En cualquier nodo (punto de unión) de un circuito, la suma de corrientes que entran es igual a la suma de corrientes que salen.<br>
+<strong>Σ Ientrada = Σ Isalida</strong>
+</div>
+
+<div class="concepto-importante">
+<strong>Ley de Voltajes de Kirchhoff (KVL - Kirchhoff's Voltage Law):</strong><br>
+En cualquier lazo cerrado de un circuito, la suma algebraica de todas las tensiones es igual a cero.<br>
+<strong>Σ V = 0</strong><br>
+(La suma de subidas de voltaje = suma de caídas de voltaje)
+</div>
+
+<h3>Aplicación Práctica de las Leyes de Kirchhoff</h3>
+
+<p>Para aplicar estas leyes en circuitos complejos:</p>
+
+<ol>
+<li><strong>Asigna direcciones a las corrientes:</strong> Aunque no sepas la dirección real, asigna una arbitrariamente. Si el resultado es negativo, simplemente significa que la dirección real es opuesta.</li>
+<li><strong>Identifica todos los nodos y lazos:</strong> Los nodos son puntos donde se conectan tres o más elementos. Los lazos son caminos cerrados.</li>
+<li><strong>Escribe ecuaciones KCL para cada nodo:</strong> Excepto uno (ya que sería redundante).</li>
+<li><strong>Escribe ecuaciones KVL para lazos independientes:</strong> Recorre cada lazo sumando algebraicamente los voltajes.</li>
+<li><strong>Resuelve el sistema de ecuaciones:</strong> Usa álgebra lineal o métodos numéricos para encontrar las corrientes desconocidas.</li>
+</ol>
+
+<div class="metodo-calculo">
+<strong>Ejemplo de aplicación KVL en un lazo:</strong><br>
+Si tenemos un lazo con una fuente de 12V y tres resistores (R1=10Ω, R2=20Ω, R3=30Ω) en serie:<br>
+<strong>+12V - I×R1 - I×R2 - I×R3 = 0</strong><br>
+<strong>12 - I×10 - I×20 - I×30 = 0</strong><br>
+<strong>12 = I×60</strong><br>
+<strong>I = 0,2A</strong>
+</div>
+
+<h3>3. Método de Análisis Nodal</h3>
+
+<p>El <strong>análisis nodal</strong> es especialmente útil para circuitos con múltiples fuentes de voltaje:</p>
+
+<ol>
+<li>Selecciona un nodo de referencia (tierra, 0V)</li>
+<li>Asigna voltajes a todos los demás nodos respecto a la referencia</li>
+<li>Aplica KCL en cada nodo no referencia</li>
+<li>Expresa cada corriente en términos de los voltajes nodales usando Ley de Ohm</li>
+<li>Resuelve el sistema de ecuaciones resultante</li>
+</ol>
+
+<h3>4. Método de Análisis de Mallas</h3>
+
+<p>El <strong>análisis de mallas</strong> es ideal para circuitos planos con múltiples lazos:</p>
+
+<ol>
+<li>Identifica todas las mallas (lazos que no contienen otros lazos)</li>
+<li>Asigna una corriente de malla a cada una</li>
+<li>Aplica KVL a cada malla</li>
+<li>Resuelve el sistema de ecuaciones para encontrar las corrientes de malla</li>
+<li>Las corrientes reales en las ramas se obtienen por superposición de las corrientes de malla</li>
+</ol>
+
+	<p>Para saber más sobre las
+	<a href="https://www.areatecnologia.com/leyes-de-kirchhoff/leyes-de-kirchhoff.html" target="_blank" title="leyes de Kirchhoff">
+	leyes de Kirchhoff</a> pincha en el enlace en rojo.</p>
+
+<h3>Simplificación mediante Equivalentes de Thévenin y Norton</h3>
+
+<p>Para circuitos complejos, podemos simplificar partes usando los <strong>teoremas de Thévenin y Norton</strong>:</p>
+
+<ul>
+<li><strong>Teorema de Thévenin:</strong> Cualquier circuito lineal con dos terminales puede representarse como una fuente de voltaje (Vth) en serie con una resistencia (Rth)</li>
+<li><strong>Teorema de Norton:</strong> El mismo circuito puede representarse como una fuente de corriente (In) en paralelo con una resistencia (Rn)</li>
+</ul>
+
+<p>Estos teoremas son especialmente útiles cuando analizas el efecto de conectar diferentes cargas a un circuito complejo.</p>
+	<p>Si quieres aprender estos 2 teoremos visita:
+	<a href="https://www.areatecnologia.com/electricidad/teorema-de-thevenin-y-norton.html" target="_blank" title="thevenin y norton">
+	Teorema de Thevenin y de Norton</a></p>
+
+<h2 id="mixtos">Circuitos Mixtos</h2>
+
+<p>Para calcular <strong>circuitos mixtos</strong> (mezcla de serie y paralelo con 3 o más resistencias), te recomendamos que vayas al siguiente enlace:
+<strong>
+<a href="https://www.areatecnologia.com/Calculo-circuitos-mixtos.htm" target="_blank" title="Calculo de Circuitos Mixtos">Calculo de Circuitos Mixtos</a></strong></p>
+
+<h2 id="alterna">Circuitos en Corriente Alterna</h2>
+
+<p>Si quieres aprender a calcular <strong>circuitos en Serie en corriente alterna</strong> te dejamos este otro enlace:</p>
+
+<p><strong><a href="https://www.areatecnologia.com/electricidad/circuitos-de-corriente-alterna.html" target="_blank" title="Circuitos Corriente Alterna">Circuitos Corriente Alterna</a></strong></p>
+
+<p>Y el fantástico libro con ejercicios para aprender a calcular circuitos en serie, paralelo y mixtos tanto en contínua como en corriente alterna:
+<a href="https://amzn.to/48jNCkL" target="_blank" title="Libro Circuitos Eléctricos">Libro Circuitos Eléctricos</a></p>
+
+<p>Si te ha gustado <a href="https://www.areatecnologia.com/TUTORIALES/CALCULO%20CIRCUITOS%20ELECTRICOS.htm" title="circuitos en serie y paralelo">Circuitos en Serie y Paralelo</a> haz click en Compartir, Gracias:</p>
+	<p>© Se permite la total o parcial reproducción del contenido, siempre y cuando se reconozca y se enlace a este artículo como la fuente de información utilizada.</p>
+
+<br>
+
+</div>
+</div>
+
+<div class="mas-paginas">
+<span class="negrita-subrayado"><br>
+TAMBIÉN TE PUEDE INTERESAR</span><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/resistencia-electrica.html" target="_blank" title="Resistencia Electrica">Resistencia Eléctrica</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/resistencia-equivalente.html" target="_blank" title="Resistencia Equivalente">Resistencia Equivalente</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/codigo-de-colores-de-resistencias.html" target="_blank" title="Codigo de Colores de Resistencias">Código de Colores de Resistencias</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/conexiones-electricas.html" target="_blank" title="Tipos de Conexiones Electricas">Tipos de Conexiones Eléctricas</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/leyes-electricidad.html" target="_blank" title="Leyes de la Electricidad">Leyes de la Electricidad y Ley de Ohm</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/ejercicios-potencia-electrica.html" target="_blank" title="Ejercicios Potencia Electrica">Ejercicios de Potencia Eléctrica</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/circuitos-electricos.html" target="_blank" title="Circuitos Electricos">Circuitos Eléctricos</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/potencia-electrica.html" target="_blank" title="Potencia Electrica">Potencia Eléctrica</a><br><br>
+
+<a href="https://www.areatecnologia.com/Calculo-circuitos-mixtos.htm" target="_blank" title="Calculo Circuitos Mixtos">Cálculo de Circuitos Mixtos</a><br><br>
+
+<a href="https://www.areatecnologia.com/TUTORIALES/CIRCUITOS%20DE%20UNA%20LAMPARA.htm" target="_blank" title="Calculos Circuitos de Una Lampara">Cálculos Circuitos de Una Lámpara</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/condensador.html" target="_blank" title="Condensador">Condensador Eléctrico</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/voltimetro.html" target="_blank" title="Voltimetro">Voltímetro</a><br><br>
+
+<a href="https://www.areatecnologia.com/electricidad/amperimetro.html" target="_blank" title="Amperimetro">Amperímetro</a><br><br>
+
+<a href="https://www.areatecnologia.com/herramientas/que-son-herramientas-electricas.html" target="_blank" title="Herramientas Eléctricas">Herramientas Eléctricas</a><br><br>
+
+<a href="https://www.areatecnologia.com/Instalacion-electrica-viviendas.htm" target="_blank" title="Instalacion Electrica Viviendas">Instalación Eléctrica en Viviendas</a><br><br>
+
+<a href="https://www.areatecnologia.com/buscador.html" target="_blank" title="buscar areatecnologia">
+<img alt="buscar areatecnologia" height="35" longdesc="buscar areatecnologia" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/botonbuscar.jpg" width="180"></a><br><br>
+
+</div>
+
+<div class="pie">
+</div>
+
+</div>
+</div>
+
+
+<script async="" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/sharethis.js.descarga"></script>
+<!--—- ShareThis END -—-->
+<script type="text/javascript" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/codigosnuevos.js.descarga"></script>
+<div id="st-el-1" class=" st-image-share-buttons st-center  st-inline-share-buttons st-animated st-hidden st-hide" style="position: absolute; width: 1243px;"><div class="st-btn st-first st-remove-label" data-network="facebook" style="display: inline-block;">
+  <img alt="facebook sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/facebook.svg">
+  
+</div><div class="st-btn st-remove-label" data-network="twitter" style="display: inline-block;">
+  <img alt="twitter sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/twitter.svg">
+  
+</div><div class="st-btn st-remove-label" data-network="pinterest" style="display: inline-block;">
+  <img alt="pinterest sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/pinterest.svg">
+  
+</div><div class="st-btn st-last st-remove-label" data-network="email" style="display: none;">
+  <img alt="email sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/email.svg">
+  
+</div></div><div id="st-3" class=" st-sticky-share-buttons st-left st-toggleable st-has-labels  st-lang-es"><div class="st-btn st-first" data-network="facebook" style="display: inline-block;">
+  <img alt="facebook sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/facebook.svg">
+  <span class="st-label">Compartir</span>
+</div><div class="st-btn st-last" data-network="twitter" style="display: inline-block;">
+  <img alt="twitter sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/twitter.svg">
+  <span class="st-label">Twittear</span>
+</div><div class="st-toggle">
+  <div class="st-left">
+    <img alt="arrow_left sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/arrow_left.svg">
+  </div>
+  <div class="st-right">
+    <img alt="arrow_right sharing button" src="./Circuitos en Serie y Paralelo_ Cálculo, Ejercicios Resueltos y Análisis Completo_files/arrow_right.svg">
+  </div>
+</div></div></body><!--—- ShareThis BEGIN -—--></html>
